@@ -3,7 +3,7 @@
 
 - 🌍 I'm based in Pune, Maharashtra, India
 - ✉️ You can contact me at [pranjalchirmade09326@gmail.com](mailto:pranjalchirmade09326@gmail.com)
-- 💼 Currently working as an **AI Developer** at **Good Health 24/7** (Remote)
+- 💼 Currently working as an **AI Developer** 
 - 🚀 Building AI-assisted healthcare apps, automated video-intake workflows, and multi-step AI agents ([PHA](https://github.com/pranjalchirmade09326-hash/PHA), [SevaHealthAI](https://github.com/pranjalchirmade09326-hash/SevaHealthAI), [DrGodly](https://github.com/pranjalchirmade09326-hash/DrGodly))
 - 🧠 Learning & exploring Multi-Agent Systems, LangGraph, RAG Pipelines, and production-grade FastAPI architectures
 - ⚡ Building reliable AI agents and clean full-stack APIs that solve real-world problems
