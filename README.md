@@ -2,9 +2,8 @@
 <h3 align="center">Agentic AI Developer | AI & Full-Stack Software Engineer</h3>
 
 - 🌍 I'm based in Pune, Maharashtra, India
-- ✉️ You can contact me at [pranjalchirmade09326@gmail.com](mailto:pranjalchirmade09326@gmail.com)
 - 💼 Currently working as an **AI Developer** 
-- 🚀 Building AI-assisted healthcare apps, automated video-intake workflows, and multi-step AI agents ([PHA](https://github.com/pranjalchirmade09326-hash/PHA), [SevaHealthAI](https://github.com/pranjalchirmade09326-hash/SevaHealthAI), [DrGodly](https://github.com/pranjalchirmade09326-hash/DrGodly))
+- 🚀 Building AI-assisted healthcare apps, automated video-intake workflows, and multi-step AI agents ([PHA](https://github.com/pranjalchirmade09326-hash/PHA), [PeerCove](https://github.com/pranjalchirmade09326-hash/PeerCove))
 - 🧠 Learning & exploring Multi-Agent Systems, LangGraph, RAG Pipelines, and production-grade FastAPI architectures
 - ⚡ Building reliable AI agents and clean full-stack APIs that solve real-world problems
 
@@ -76,10 +75,6 @@
 
 <p align="left">
   <img src="https://github-readme-stats.vercel.app/api?username=pranjalchirmade09326-hash&show_icons=true&hide_border=true&bg_color=000000&title_color=facc15&icon_color=facc15&text_color=ffffff" alt="Pranjal's GitHub Stats" />
-</p>
-
-<p align="left">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=pranjalchirmade09326-hash&hide_border=true&background=000000&ring=facc15&fire=facc15&currStreakLabel=facc15&sideLabels=ffffff&currStreakNum=ffffff&sideNums=ffffff&dates=ffffff" alt="Pranjal's GitHub Streak" />
 </p>
 
 <p align="left">
