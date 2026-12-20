@@ -85,3 +85,13 @@
 <p align="left">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=pranjalchirmade09326-hash&layout=compact&hide_border=true&bg_color=000000&title_color=facc15&text_color=ffffff&langs_count=10" alt="Pranjal's Top Languages" />
 </p>
+
+### Contribution Graph
+
+<p align="left">
+  <img src="https://ghchart.rshah.org/facc15/pranjalchirmade09326-hash" alt="Pranjal's GitHub Contribution Graph" />
+</p>
+
+<p align="left">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=pranjalchirmade09326-hash&bg_color=000000&color=facc15&line=facc15&point=ffffff&area=true&hide_border=true" alt="Pranjal's Activity Graph" />
+</p>
